@@ -696,7 +696,18 @@
   "views": 19000,
   "imageUrl": "https://github.com/sahanddler/pdf/raw/main/spi.png"
 },
- 
+ {
+  "id": "Qurantv",
+  "name": "Quran TV",
+  "streamUrl": "https://quran-live.rekopalany22.workers.dev/live.m3u8",
+  "descriptionKu": "کەناڵی قورئان",
+  "descriptionAr": "قناة قرآن",
+  "descriptionEn": "Quran TV",
+  "category": "ayne",
+  "language": "sorani",
+  "views": 4000,
+  "imageUrl": "https://i.ibb.co/HDXh8Lmk/cc0b87400bf9.png"
+},
 {
   "id": "farmuda",
   "name": "Farmuda TV",

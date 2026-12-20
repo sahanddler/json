@@ -1,5 +1,16 @@
 [
-    
+    {
+    "id": "rudaw",
+    "name": "rudaw",
+    "streamUrl": "http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_sport_hd/tracks-v1a1/mono.ts.m3u8",
+    "descriptionKu": "هەواڵ و ڕووداوەکانی هەرێمی کوردستان",
+    "descriptionAr": "الأخبار والأحداث في إقليم كردستان",
+    "descriptionEn": "News and events in the Kurdistan Region",
+    "category": "news",
+    "language": "sorani",
+    "views": 50000,
+    "imageUrl": "https://github.com/sahanddler/pdf/raw/main/rudaw.png"
+  },
   {
     "id": "rudaw",
     "name": "rudaw",

@@ -124,7 +124,7 @@
     "name": "مەککە ناوەڕاستی وشکانییە ",
     "category": "زانستی",
     "url": "https://wise-library.com/librarywise/public/uploads/uploads/pdf/1660222721.pdf"
-  }, 
+  },
   {
     "aboutpdf": "کتێبی فیزیا لە ژیانی ڕۆژانەدا باسی گرنگی زانستی فیزیا لە ژیانی ڕۆژانەدا و شیکردنەوەی چەند باسێک کە لە ژیانی ڕۆژانە بەکاریەهێنین",
     "image": "https://github.com/sahanddler/pdf/raw/main/phs.png",
@@ -142,5 +142,14 @@
     "name": "دەربارەی مێشک و خەواندنی موگناتیسی",
     "category": "زانستی",
     "url": "https://github.com/sahanddler/PDF/raw/main/ebook1.pdf"
-  } 
+  },
+  {
+    "aboutpdf": "ئەم کتێبە باس لە زانستی سەربازیی دەکات ،زانستی سەربازی ئامرازێکی گرنگە نەک تەنها هونەرێکی توندوتیژی،\nگومانێکی خراپە کە زانستی سەربازی تەنها و وەک لێکۆڵینەوە لە توندوتیژی و  \nوێرانکاری سەیر بکەین کە هونەرێکی تاریکی بەکارهێنانی هێزە ، بەڵام زۆر جێی \nبایەخە گرنگیە قوڵەکەی وەک دیسیپلینێکی زانستی چارەنوسساز بناسین کە کاریگەریە بەرجەستەکانی لەسەر دەرئەنجامی جەنگ هەیە.",
+    "image": "https://github.com/sahanddler/json/raw/main/images/img_1797785505314.jpg",
+    "author": "محمد عبدالکریم جاف",
+    "link": "https://drive.google.com/file/d/17pwM548yvk8klgvLDlAZE9RvMoIj12yZ/view?usp=drivesdk",
+    "name": "سەرەتایەک لە زانستی سەربازی",
+    "category": "زانستی",
+    "url": "https://github.com/sahanddler/json/raw/main/pdfs/سەرەتایەک لە زانستی سەربازی.pdf"
+  }
 ]

@@ -1,5 +1,14 @@
 [
   {
+    "aboutpdf": "ئەم کتێبە باس لە زانستی سەربازیی دەکات ،زانستی سەربازی ئامرازێکی گرنگە نەک تەنها هونەرێکی توندوتیژی،\nگومانێکی خراپە کە زانستی سەربازی تەنها و وەک لێکۆڵینەوە لە توندوتیژی و  \nوێرانکاری سەیر بکەین کە هونەرێکی تاریکی بەکارهێنانی هێزە ، بەڵام زۆر جێی \nبایەخە گرنگیە قوڵەکەی وەک دیسیپلینێکی زانستی چارەنوسساز بناسین کە کاریگەریە بەرجەستەکانی لەسەر دەرئەنجامی جەنگ هەیە.",
+    "image": "https://github.com/sahanddler/json/raw/main/images/img_1797785505314.jpg",
+    "author": "محمد عبدالکریم جاف",
+    "link": "https://drive.google.com/file/d/17pwM548yvk8klgvLDlAZE9RvMoIj12yZ/view?usp=drivesdk",
+    "name": "سەرەتایەک لە زانستی سەربازی",
+    "category": "زانستی",
+    "url": "https://github.com/sahanddler/json/raw/main/pdfs/سەرەتایەک لە زانستی سەربازی.pdf"
+  },
+  {
     "aboutpdf": "ئەم کتێبە هیچ کورتەیەکی بەردەست نییە",
     "image": "https://github.com/sahanddler/json/raw/main/images/img_1797708512391.jpg",
     "author": "پ.د رفیق شوانی",
@@ -519,15 +528,6 @@
     "name": "پیرەمێر و دەریا",
     "category": "بادینی",
     "url": "https://github.com/sahanddler/PDF/raw/main/%D9%BE%DB%8C%D8%B1%DB%95%D9%85%DB%8E%D8%B1%20%D9%88%20%D8%AF%DB%95%D8%B1%DB%8C%D8%A7%D8%8C%20%D8%A6%D9%88%D8%B3%D8%A7%D9%85%20%D8%AE%D8%B4%D8%AE%D8%A7%D8%B4%DB%8C_compressed.pdf"
-  },
-  {
-    "aboutpdf": "ئەم کتێبە هیچ کورتەیەکی بەردەست نییە",
-    "image": "https://github.com/sahanddler/pdf/raw/main/sarbaz.png",
-    "author": "محمد عبدالکریم جاف",
-    "link": "https://drive.google.com/file/d/1UMPAQdd0QTmvhWi-pR4mi02dKxTKlgqa/view?usp=drivesdk",
-    "name": "سەرەتایەک لە زانستی سەربازی",
-    "category": "هەمەڕەنگ",
-    "url": "https://github.com/sahanddler/PDF/raw/main/__%D8%B3%DB%95%D8%B1%DB%95%D8%AA%D8%A7%DB%8C%DB%95%DA%A9%20%D9%84%DB%95%20%D8%B2%D8%A7%D9%86%D8%B3%D8%AA%DB%8C%20%D8%B3%DB%95%D8%B1%D8%A8%D8%A7%D8%B2%DB%8C%20(1)_.pdf"
   },
   {
     "aboutpdf": "ئەم کتێبە هیچ کورتەیەکی بەردەست نییە",

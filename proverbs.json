@@ -1,0 +1,74 @@
+[
+  {
+    "id": "prov_1",
+    "category": "proverbs",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_ku": "تەواوکردنی پەندی پێشینان: «دار بە بەری خۆی ____.»",
+    "question_en": "Complete the Kurdish proverb meaning 'one is weighted by their own deeds/kin':",
+    "options_ku": [
+      "دادەچەمێتەوە",
+      "دەسووتێت",
+      "دەشکێت",
+      "دەفڕێت"
+    ],
+    "options_en": [
+      "bends down (with its own fruit)",
+      "burns",
+      "breaks",
+      "flies"
+    ],
+    "correct_index": 0,
+    "explanation_ku": "«دار بە بەری خۆی دادەچەمێتەوە» بە واتای ئەوەی مرۆڤی خاوەن هێز و زانست دەبێت هێمن و سادە بێت.",
+    "explanation_en": "Like a fruit-laden tree bending down, knowledgeable people remain humble.",
+    "source": "Kurdish Proverbs Collection"
+  },
+  {
+    "id": "prov_2",
+    "category": "proverbs",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_ku": "مانای پەندی «قەترە قەترە دەبێتە گۆم» چییە؟",
+    "question_en": "What does the proverb 'Drop by drop becomes a lake' mean?",
+    "options_ku": [
+      "هەوڵی بچووک و بەردەوام ئەنجامی گەورە دەدات",
+      "باران هەمیشە زەرەر دەدات",
+      "ئاو هیچ نرخێکی نییە",
+      "چاوەڕێ مەکە کار بکەیت"
+    ],
+    "options_en": [
+      "Small consistent efforts lead to big results",
+      "Rain is harmful",
+      "Water has no value",
+      "Avoid working"
+    ],
+    "correct_index": 0,
+    "explanation_ku": "بە واتای بەردەوامی و صەبرە؛ وەک خوێندنەوەی کەمێک هەموو ڕۆژێک!",
+    "explanation_en": "Consistent small steps compound into major achievements.",
+    "source": "Kurdish Proverbs Collection"
+  },
+  {
+    "id": "prov_3",
+    "category": "proverbs",
+    "type": "mcq",
+    "difficulty": "hard",
+    "question_ku": "تەواوکردنی پەندی: «گەر دەتەوێت بزانیت پێگەی مرۆڤ چییە، سەیری ____ بکە.»",
+    "question_en": "Complete the saying: 'To know a person's character, look at their ____.'",
+    "options_ku": [
+      "هاوڕێکانی",
+      "دیوارەکەی",
+      "ڕەنگی چاوی",
+      "کڵاوەکەی"
+    ],
+    "options_en": [
+      "friends/companions",
+      "wall",
+      "eye color",
+      "hat"
+    ],
+    "correct_index": 0,
+    "explanation_ku": "هاوڕێ و ژینگەی مرۆڤ ڕەنگدانەوەی بیروباوەڕ و هەڵسوکەوتی ئەوە.",
+    "explanation_en": "A person's companions reflect their values and habits.",
+    "source": "Kurdish Proverbs Collection"
+  }
+]

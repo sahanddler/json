@@ -1,0 +1,311 @@
+{
+  "language_scrambles": [
+    {
+      "id": "scr_1",
+      "word": "کتێب",
+      "hint_ku": "کۆمەڵێک پەڕەی نووسراو کە دەیخوێنیتەوە",
+      "hint_en": "Pages you read",
+      "difficulty": "easy"
+    },
+    {
+      "id": "scr_2",
+      "word": "خوێنەر",
+      "hint_ku": "کەسێک کە کتێب دەخوێنێتەوە",
+      "hint_en": "A person who reads",
+      "difficulty": "easy"
+    },
+    {
+      "id": "scr_3",
+      "word": "نەورۆز",
+      "hint_ku": "جەژنی سەرەتای بەهار و ساڵی نوێی کوردی",
+      "hint_en": "Kurdish New Year festival",
+      "difficulty": "easy"
+    },
+    {
+      "id": "scr_4",
+      "word": "هەولێر",
+      "hint_ku": "پایتەختی هەرێمی کوردستان",
+      "hint_en": "Capital of Kurdistan Region",
+      "difficulty": "easy"
+    },
+    {
+      "id": "scr_5",
+      "word": "زانیاری",
+      "hint_ku": "ئەوەی لە خوێندنەوە و فێربوونەوە وەردەگیرێت",
+      "hint_en": "Knowledge gained from learning",
+      "difficulty": "medium"
+    },
+    {
+      "id": "scr_6",
+      "word": "شاعیر",
+      "hint_ku": "ئەو کەسەی هۆنراوە دەنووسێت",
+      "hint_en": "One who writes poetry",
+      "difficulty": "medium"
+    },
+    {
+      "id": "scr_7",
+      "word": "مێژوو",
+      "hint_ku": "باسکردنی ڕووداوەکانی ڕابردوو",
+      "hint_en": "Study of past events",
+      "difficulty": "medium"
+    },
+    {
+      "id": "scr_8",
+      "word": "کەلەپوور",
+      "hint_ku": "میرات و فەرهەنگی نەوەکانی پێشوو",
+      "hint_en": "Cultural heritage",
+      "difficulty": "hard"
+    },
+    {
+      "id": "scr_9",
+      "word": "فەلسەفە",
+      "hint_ku": "خۆشەویستی دانایی و بیرکردنەوەی قووڵ",
+      "hint_en": "Love of wisdom",
+      "difficulty": "hard"
+    }
+  ],
+  "language_missing_words": [
+    {
+      "id": "mw_1",
+      "sentence_ku": "کتێب باشترین ____ مرۆڤە لە تەنیاییدا.",
+      "sentence_en": "A book is a person's best ____ in solitude.",
+      "options_ku": [
+        "هاوڕێی",
+        "دیواری",
+        "خەوی",
+        "دەنگی"
+      ],
+      "options_en": [
+        "friend",
+        "wall",
+        "sleep",
+        "noise"
+      ],
+      "correct_index": 0,
+      "difficulty": "easy",
+      "explanation_ku": "ئەم دەربڕینە بە واتای ئەوەیە کە کتێب هاودەمێکی بەنرخی مرۆڤە.",
+      "explanation_en": "Books serve as valuable companions."
+    },
+    {
+      "id": "mw_2",
+      "sentence_ku": "لە ٢١ی ئازاردا گەلی کورد جەژنی ____ پیرۆز دەکات.",
+      "sentence_en": "On March 21, Kurds celebrate ____.",
+      "options_ku": [
+        "نەورۆز",
+        "زستان",
+        "باران",
+        "پایز"
+      ],
+      "options_en": [
+        "Nowruz",
+        "winter",
+        "rain",
+        "autumn"
+      ],
+      "correct_index": 0,
+      "difficulty": "easy",
+      "explanation_ku": "نەورۆز سەرەتای بەهار و ساڵی نوێی کوردییە.",
+      "explanation_en": "Nowruz marks the spring equinox and Kurdish New Year."
+    },
+    {
+      "id": "mw_3",
+      "sentence_ku": "نووسەری ڕۆمانی «دواهەمین هەناری دونیا» ____ـە.",
+      "sentence_en": "The author of 'The Last Pomegranate of the World' is ____.",
+      "options_ku": [
+        "بەختیار عەلی",
+        "نالی",
+        "مەحوی",
+        "بێخود"
+      ],
+      "options_en": [
+        "Bachtyar Ali",
+        "Nali",
+        "Mahwi",
+        "Bekhud"
+      ],
+      "correct_index": 0,
+      "difficulty": "medium",
+      "explanation_ku": "ئەم ڕۆمانە لەلایەن نووسەری هاوچەرخی کورد بەختیار عەلی نووسراوە.",
+      "explanation_en": "This acclaimed novel was written by Bachtyar Ali."
+    },
+    {
+      "id": "mw_4",
+      "sentence_ku": "کەسێک کە هۆنراوەی کوردی دادەنێت پێی دەوترێت ____.",
+      "sentence_en": "Someone who composes poetry is called a ____.",
+      "options_ku": [
+        "شاعیر",
+        "وێنەگر",
+        "ئەندازیار",
+        "پزیشک"
+      ],
+      "options_en": [
+        "poet",
+        "photographer",
+        "engineer",
+        "doctor"
+      ],
+      "correct_index": 0,
+      "difficulty": "easy",
+      "explanation_ku": "شاعیر بە نووسەری هۆنراوە و شیعر دەوترێت.",
+      "explanation_en": "A poet writes verse and poetry."
+    },
+    {
+      "id": "mw_5",
+      "sentence_ku": "هاوواتای وشەی «زیرەک» لە زمانی کوردیدا ____ـە.",
+      "sentence_en": "A Kurdish synonym for 'smart' (zirek) is ____.",
+      "options_ku": [
+        "هۆشمەند",
+        "بێدەنگ",
+        "دوور",
+        "سارد"
+      ],
+      "options_en": [
+        "intelligent (hoşmend)",
+        "quiet",
+        "far",
+        "cold"
+      ],
+      "correct_index": 0,
+      "difficulty": "hard",
+      "explanation_ku": "«هۆشمەند» و «دانا» هاوواتای وشەی زیرەکن.",
+      "explanation_en": "Hoshmend means intelligent/wise."
+    }
+  ],
+  "language_word_meanings": [
+    {
+      "id": "wm_set_1",
+      "difficulty": "easy",
+      "pairs": [
+        {
+          "word_ku": "ڕۆشنایی",
+          "meaning_ku": "ڕووناکی و تیشک",
+          "word_en": "Roshnayi",
+          "meaning_en": "Light / Brightness"
+        },
+        {
+          "word_ku": "هاودەم",
+          "meaning_ku": "هاوڕێ و هاوبەش",
+          "word_en": "Hawdem",
+          "meaning_en": "Companion"
+        },
+        {
+          "word_ku": "ئاشتی",
+          "meaning_ku": "بێ شەڕی و تەبایی",
+          "word_en": "Ashti",
+          "meaning_en": "Peace"
+        },
+        {
+          "word_ku": "هیوا",
+          "meaning_ku": "ئومێد و چاوەڕوانی باش",
+          "word_en": "Hiwa",
+          "meaning_en": "Hope"
+        }
+      ]
+    },
+    {
+      "id": "wm_set_2",
+      "difficulty": "medium",
+      "pairs": [
+        {
+          "word_ku": "شانازی",
+          "meaning_ku": "سەربەرزی و پێخۆشبوون",
+          "word_en": "Shanazi",
+          "meaning_en": "Pride / Honor"
+        },
+        {
+          "word_ku": "وەرگێڕ",
+          "meaning_ku": "گۆڕینی دەق لە زمانێکەوە بۆ یەکێکی تر",
+          "word_en": "Werger",
+          "meaning_en": "Translator"
+        },
+        {
+          "word_ku": "سەرچاوە",
+          "meaning_ku": "ئەو شوێنەی زانیاری لێ وەردەگیرێت",
+          "word_en": "Serchawe",
+          "meaning_en": "Source / Spring"
+        },
+        {
+          "word_ku": "تێڕامان",
+          "meaning_ku": "بیرکردنەوەی قووڵ",
+          "word_en": "Teraman",
+          "meaning_en": "Reflection / Contemplation"
+        }
+      ]
+    },
+    {
+      "id": "wm_set_3",
+      "difficulty": "hard",
+      "pairs": [
+        {
+          "word_ku": "ئەندێشە",
+          "meaning_ku": "بیر و خەیاڵی داهێنەرانە",
+          "word_en": "Endeshe",
+          "meaning_en": "Thought / Imagination"
+        },
+        {
+          "word_ku": "پەرەسەندن",
+          "meaning_ku": "گەشەکردن و بەرەوپێشچوون",
+          "word_en": "Peresendin",
+          "meaning_en": "Development / Evolution"
+        },
+        {
+          "word_ku": "ناوازە",
+          "meaning_ku": "دەگمەن و زۆر جوان",
+          "word_en": "Nawaze",
+          "meaning_en": "Unique / Rare"
+        },
+        {
+          "word_ku": "ڕەوانبێژی",
+          "meaning_ku": "جوانی و کاریگەری لە قسەکردن و نووسیندا",
+          "word_en": "Rewanbezhi",
+          "meaning_en": "Rhetoric / Eloquence"
+        }
+      ]
+    }
+  ],
+  "language_letter_puzzles": [
+    {
+      "id": "lp_1",
+      "letters": [
+        "ک",
+        "ت",
+        "ێ",
+        "ب",
+        "ن",
+        "ا"
+      ],
+      "valid_words": [
+        "کتێب",
+        "تاب",
+        "بان",
+        "تان",
+        "ناب"
+      ],
+      "hint_ku": "وشەیەک دروست بکە پەیوەست بە خوێندنەوە (لانیکەم ٢ وشە بدۆزەرەوە)",
+      "hint_en": "Connect letters to form valid Kurdish words (find at least 2)",
+      "difficulty": "easy"
+    },
+    {
+      "id": "lp_2",
+      "letters": [
+        "د",
+        "ا",
+        "ر",
+        "ە",
+        "و",
+        "س"
+      ],
+      "valid_words": [
+        "دار",
+        "سەر",
+        "دەر",
+        "راس",
+        "سادە",
+        "وەر"
+      ],
+      "hint_ku": "وشەی ماناداری کوردی لەم پیتانە دروست بکە",
+      "hint_en": "Form meaningful Kurdish words from these letters",
+      "difficulty": "medium"
+    }
+  ]
+}

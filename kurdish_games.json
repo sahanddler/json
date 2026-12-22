@@ -186,7 +186,7 @@
     {
       "id": "lp_1",
       "letters": ["ک", "ت", "ێ", "ب", "ن", "ا","ر","و","س","ە"],
-      "valid_words": ["کتێب", "تاب", "بان", "تان", "ناب"],
+      "valid_words": ["کتێب", "تاب", "بان", "تان", "ناب","نووسەر"],
       "hint_ku": "وشەیەک دروست بکە پەیوەست بە خوێندنەوە (لانیکەم ٢ وشە بدۆزەرەوە)",
       "hint_en": "Connect letters to form valid Kurdish words (find at least 2)",
       "difficulty": "easy"

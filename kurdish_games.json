@@ -196,6 +196,20 @@
       "info_ku": "یەکێک لە ڕووبارە سەرەکییەکانی زاگڕۆس کە دەڕژێتە دەریاچەی دەربەندیخان و لە خوارەوە بە دیالە ناسراوە.",
       "info_en": "A major Zagros river feeding Darbandikhan Lake; known as the Diyala River further downstream before joining the Tigris.",
       "source": "Encyclopædia Britannica"
+    },
+    {
+      "id": "geo_hawraman",
+      "name_ku": "هەورامان",
+      "name_en": "Hawraman (Hewraman)",
+      "type": "region",
+      "difficulty": "hard",
+      "lat": 35.25,
+      "lon": 46.2,
+      "region_ku": "نێوان هەرێمی کوردستان و ڕۆژهەڵاتی کوردستان",
+      "region_en": "Borderlands of Southern and Eastern Kurdistan",
+      "info_ku": "ناوچەیەکی شاخاوی و کەلەپووری کوردییە کە لە ساڵی ٢٠٢١دا وەک کەلەپووری جیهانی یوونێسکۆ تۆمار کرا.",
+      "info_en": "A mountainous Kurdish cultural landscape inscribed as a UNESCO World Heritage site in 2021.",
+      "source": "UNESCO World Heritage Centre"
     }
   ],
   "language_scrambles": [
@@ -261,6 +275,13 @@
       "hint_ku": "خۆشەویستی دانایی و بیرکردنەوەی قووڵ",
       "hint_en": "Love of wisdom",
       "difficulty": "hard"
+    },
+    {
+      "id": "scr_10",
+      "word": "کوردایەتی",
+      "hint_ku": "خۆشەویستی زمان، خاک و فەرهەنگی کورد",
+      "hint_en": "Devotion to Kurdish language, land, and culture",
+      "difficulty": "easy"
     }
   ],
   "language_missing_words": [
@@ -313,11 +334,22 @@
       "sentence_ku": "هاوواتای وشەی «زیرەک» لە زمانی کوردیدا ____ـە.",
       "sentence_en": "A Kurdish synonym for 'smart' (zirek) is ____.",
       "options_ku": ["هۆشمەند", "بێدەنگ", "دوور", "سارد"],
-      "options_en": ["intelligent (hoşmend)", "quiet", "far", "cold"],
+      "options_en": ["intelligent (hoshmend)", "quiet", "far", "cold"],
       "correct_index": 0,
       "difficulty": "hard",
       "explanation_ku": "«هۆشمەند» و «دانا» هاوواتای وشەی زیرەکن.",
       "explanation_en": "Hoshmend means intelligent/wise."
+    },
+    {
+      "id": "mw_6",
+      "sentence_ku": "لە هەڵپەڕکێی کوردیدا، کەسی پێشەنگی ڕیزەکە پێی دەوترێت ____.",
+      "sentence_en": "In Kurdish folk dance, the lead dancer at the front of the line is called ____.",
+      "options_ku": ["سەرچۆپی", "دەهۆڵژەن", "گەڕیان", "بەندبێژ"],
+      "options_en": ["sarchopi", "drummer", "geryan", "bard"],
+      "correct_index": 0,
+      "difficulty": "easy",
+      "explanation_ku": "سەرچۆپی ڕێبەرایەتی کۆمەڵەکە دەکات و ڕیتم و جووڵەی هەڵپەڕکێ ڕێکدەخات.",
+      "explanation_en": "The sarchopi leads the circle or line of dancers."
     }
   ],
   "language_word_meanings": [
@@ -350,6 +382,16 @@
         {"word_ku": "ناوازە", "meaning_ku": "دەگمەن و زۆر جوان", "word_en": "Nawaze", "meaning_en": "Unique / Rare"},
         {"word_ku": "ڕەوانبێژی", "meaning_ku": "جوانی و کاریگەری لە قسەکردن و نووسیندا", "word_en": "Rewanbezhi", "meaning_en": "Rhetoric / Eloquence"}
       ]
+    },
+    {
+      "id": "wm_set_4",
+      "difficulty": "medium",
+      "pairs": [
+        {"word_ku": "خاک", "meaning_ku": "زەوی و نیشتمان", "word_en": "Khak", "meaning_en": "Soil / Homeland"},
+        {"word_ku": "بەڵێن", "meaning_ku": "پەیمان و وادە", "word_en": "Belen", "meaning_en": "Promise / Pledge"},
+        {"word_ku": "هەوار", "meaning_ku": "شوێنی هاوینەهەواری و مانەوە", "word_en": "Hewar", "meaning_en": "Summer camp / Highland pasture"},
+        {"word_ku": "شاخ", "meaning_ku": "بەرزایی و کێوی سەخت", "word_en": "Shakh", "meaning_en": "Mountain"}
+      ]
     }
   ],
   "language_letter_puzzles": [
@@ -368,6 +410,14 @@
       "hint_ku": "وشەی ماناداری کوردی لەم پیتانە دروست بکە",
       "hint_en": "Form meaningful Kurdish words from these letters",
       "difficulty": "medium"
+    },
+    {
+      "id": "lp_3",
+      "letters": ["ک", "و", "ر", "د", "ا", "ن"],
+      "valid_words": ["کورد", "ڕان", "دار", "کارد", "دان"],
+      "hint_ku": "وشەی کوردی لەم پیتانە دروست بکە",
+      "hint_en": "Form valid Kurdish words from these letters",
+      "difficulty": "easy"
     }
   ],
   "quiz_questions": [
@@ -409,8 +459,8 @@
       "options_ku": ["١٨٩٨ لە قاهیرە", "١٩٢٠ لە بەغدا", "١٩٤٦ لە سلێمانی", "١٨٥٠ لە تاران"],
       "options_en": ["1898 in Cairo", "1920 in Baghdad", "1946 in Sulaymaniyah", "1850 in Tehran"],
       "correct_index": 0,
-      "explanation_ku": "لە ٢٢ی نیسانی ١٨٩٨ میقداد مەدحەت بەدرخان یەکەم ژمارەی ڕۆژنامەی «کوردستان»ی لە قاهیرە دەرکرد.",
-      "explanation_en": "Miqdad Midhat Bedir Khan published the first issue of Kurdistan in Cairo on April 22, 1898.",
+      "explanation_ku": "لە ٢٢ی نیسانی ١٨٩٨ یەکەم ژمارەی ڕۆژنامەی «کوردستان» لە قاهیرە دەرچوو.",
+      "explanation_en": "The first issue of Kurdistan newspaper was published in Cairo on April 22, 1898.",
       "source": "Kurdish Journalism Archives / Encyclopædia Iranica"
     },
     {
@@ -426,20 +476,6 @@
       "explanation_ku": "ئەحمەدی خانی لە کۆتایی سەدەی ١٧دا داستانی «مەم و زین»ی بە کوردی کورمانجی نووسی؛ «شەرەفنامە» هی شەرەفخانی بەدلیسییە.",
       "explanation_en": "Ehmedê Xanî composed Mem û Zîn in the late 17th century; Sharafnama was written by Sharafkhan Bidlisi.",
       "source": "Encyclopædia Iranica"
-    },
-    {
-      "id": "hist_5",
-      "category": "history",
-      "type": "mcq",
-      "difficulty": "hard",
-      "question_ku": "سەلاحەدینی ئەییوبی (سەرکردەی سەدەی ١٢) لە چ بنەچەیەکی مێژوویی بوو؟",
-      "question_en": "What historical background did the 12th-century leader Saladin (Salah al-Din) come from?",
-      "options_ku": ["کورد", "مەغۆل", "فارس", "ئەندەلوسی"],
-      "options_en": ["Kurdish", "Mongol", "Persian", "Andalusian"],
-      "correct_index": 0,
-      "explanation_ku": "بەپێی سەرچاوە مێژووییە باوەڕپێکراوەکان، سەلاحەدین لە خێزانێکی کوردی تکریت بوو و بناغەی دەوڵەتی ئەییوبی دانا.",
-      "explanation_en": "Historical sources identify Saladin as born into a Kurdish family in Tikrit and founder of the Ayyubid dynasty.",
-      "source": "Encyclopædia Britannica"
     },
     {
       "id": "cult_1",
@@ -465,7 +501,7 @@
       "options_ku": ["بە شێوەی بەکۆمەڵ و دەستگرتن", "بە تەنها بێ مۆسیقا", "لەسەر تەنیا یەک قاچ بێ جووڵە", "دانیشتوو لەسەر کورسی"],
       "options_en": ["In a group holding hands in a line/circle", "Alone without music", "Standing still", "Seated on chairs"],
       "correct_index": 0,
-      "explanation_ku": "هەڵپەڕکێ (چۆپی، گەڕیان، سێ‌پێ و ...) یەکێک لە هێماکانی یەکگرتوویی و شادیی کۆمەڵگای کوردییە.",
+      "explanation_ku": "هەڵپەڕکێ (چۆپی، گەڕیان، سێ‌پێ و هتد) یەکێک لە هێماکانی یەکگرتوویی و شادیی کۆمەڵگای کوردییە.",
       "explanation_en": "Halparke (such as Chopy and Geryan) is performed in a linked circle or line led by a sarchopi.",
       "source": "Kurdish Folk Heritage"
     },
@@ -489,12 +525,12 @@
       "type": "mcq",
       "difficulty": "easy",
       "question_ku": "کام ئامێرە هەواییە نەریتییە لە مۆسیقای کوردی و هەڵپەڕکێدا زۆر بەکاردێت؟",
-      "question_en": "Which traditional wind instrument is iconic in Kurdish folk music (text mode)?",
+      "question_en": "Which traditional wind instrument is iconic in Kurdish folk music?",
       "options_ku": ["زوڕنا و شمشاڵ", "پیانۆی گراند", "ساکسۆفۆن", "گیتاری کارەبایی"],
       "options_en": ["Zurna and Shimshal", "Grand Piano", "Saxophone", "Electric Guitar"],
       "correct_index": 0,
-      "explanation_ku": "زوڕنا (زۆرجار لەگەڵ دەهۆڵ) و شمشاڵی شوان لە کۆنترین ئامێرە ڕەسەنەکانی مۆسیقای کوردین. (تێبینی: ئەم پرسیارە بە دۆخی دەقە چونکە فایلی دەنگی مۆڵەتدار زیاد نەکراوە.)",
-      "explanation_en": "Zurna (often paired with dahol drum) and shimshal flute are central Kurdish instruments. (Text mode active until licensed audio files are added.)",
+      "explanation_ku": "زوڕنا (زۆرجار لەگەڵ دەهۆڵ) و شمشاڵی شوان لە کۆنترین ئامێرە ڕەسەنەکانی مۆسیقای کوردین.",
+      "explanation_en": "Zurna (often paired with dahol drum) and shimshal flute are central Kurdish instruments.",
       "source": "Kurdish Ethnomusicology"
     },
     {
@@ -502,13 +538,13 @@
       "category": "music",
       "type": "mcq",
       "difficulty": "medium",
-      "question_ku": "ئامێری «دەف» زیاتر بە چ شێوازێک و لە کام نەریتی مۆسیقای کوردیدا ناسراوە؟",
-      "question_en": "Which percussion frame drum is deeply associated with Kurdish spiritual and folk music?",
+      "question_ku": "ئامێری «دەف» زیاتر لە کام نەریتی مۆسیقای کوردیدا ناسراوە؟",
+      "question_en": "Which percussion frame drum is deeply associated with Kurdish folk and spiritual music?",
       "options_ku": ["دەف", "ڤایۆلین", "ئۆرگ", "چێلۆ"],
       "options_en": ["Daf", "Violin", "Organ", "Cello"],
       "correct_index": 0,
-      "explanation_ku": "دەف ئامێرێکی کۆنی لێدانی کوردییە کە لە مۆسیقای عیرفانی و بۆنە فۆلکلۆرییەکانی کوردستاندا (بەتایبەت هەورامان و سنە) ڕۆڵێکی گەورەی هەیە.",
-      "explanation_en": "The daf frame drum is deeply rooted in Kurdish Sufi and folk traditions, especially in Sanandaj and Hawraman.",
+      "explanation_ku": "دەف ئامێرێکی کۆنی لێدانی کوردییە کە لە بۆنە فۆلکلۆری و هونەرییەکانی کوردستاندا جێگەی دیاری هەیە.",
+      "explanation_en": "The daf frame drum is deeply rooted in Kurdish folk and cultural traditions.",
       "source": "Encyclopædia Iranica (Music)"
     },
     {
@@ -521,8 +557,8 @@
       "options_ku": ["ئامێری ژێدار (دوژێ یان سێژێ)", "ئامێری هەوایی", "ئامێری لێدان", "ئامێری ئەلیکترۆنی"],
       "options_en": ["Long-necked stringed lute", "Wind instrument", "Percussion", "Electronic"],
       "correct_index": 0,
-      "explanation_ku": "تەنبوور ئامێرێکی ژێداری زۆر کۆنی ناوچەی زاگڕۆس و کرماشان و هەورامانە.",
-      "explanation_en": "The tanbur is an ancient long-necked stringed lute closely tied to the Zagros and Kermanshah traditions.",
+      "explanation_ku": "تەنبوور ئامێرێکی ژێداری زۆر کۆنی ناوچەی زاگڕۆس و هەورامان و کرماشانە.",
+      "explanation_en": "The tanbur is an ancient long-necked stringed lute tied to the Zagros tradition.",
       "source": "Encyclopædia Iranica"
     },
     {
@@ -531,11 +567,11 @@
       "type": "mcq",
       "difficulty": "easy",
       "question_ku": "تەواوکردنی پەندی پێشینان: «دار بە بەری خۆی ____.»",
-      "question_en": "Complete the Kurdish proverb meaning 'one is weighted by their own deeds/kin':",
+      "question_en": "Complete the Kurdish proverb: 'A tree bends under its own ____.'",
       "options_ku": ["دادەچەمێتەوە", "دەسووتێت", "دەشکێت", "دەفڕێت"],
       "options_en": ["bends down (with its own fruit)", "burns", "breaks", "flies"],
       "correct_index": 0,
-      "explanation_ku": "«دار بە بەری خۆی دادەچەمێتەوە» بە واتای ئەوەی مرۆڤی خاوەن هێز و زانست دەبێت هێمن و سادە بێت.",
+      "explanation_ku": "«دار بە بەری خۆی دادەچەمێتەوە» بە واتای ئەوەی مرۆڤی خاوەن زانست و توانا دەبێت سادە و خاکەڕا بێت.",
       "explanation_en": "Like a fruit-laden tree bending down, knowledgeable people remain humble.",
       "source": "Kurdish Proverbs Collection"
     },
@@ -549,7 +585,7 @@
       "options_ku": ["هەوڵی بچووک و بەردەوام ئەنجامی گەورە دەدات", "باران هەمیشە زەرەر دەدات", "ئاو هیچ نرخێکی نییە", "چاوەڕێ مەکە کار بکەیت"],
       "options_en": ["Small consistent efforts lead to big results", "Rain is harmful", "Water has no value", "Avoid working"],
       "correct_index": 0,
-      "explanation_ku": "بە واتای بەردەوامی و صەبرە؛ وەک خوێندنەوەی کەمێک هەموو ڕۆژێک!",
+      "explanation_ku": "بە واتای بەردەوامی و سەبرە؛ وەک خوێندنەوەی کەمێک هەموو ڕۆژێک.",
       "explanation_en": "Consistent small steps compound into major achievements.",
       "source": "Kurdish Proverbs Collection"
     },
@@ -606,85 +642,155 @@
       "options_en": ["Lake Dukan", "Lake Van", "Lake Urmia", "Lake Baikal"],
       "correct_index": 0,
       "explanation_ku": "دەریاچەی دووکان گەورەترین دەریاچەی ناو هەرێمی کوردستانە؛ دەریاچەی وان لە تورکیا و ئورمییە لە ئێرانن.",
-      "explanation_en": "Lake Dukan is the largest inside the Kurdistan Region of Iraq (Van is in Turkey; Urmia is in Iran).",
+      "explanation_en": "Lake Dukan is the largest inside the Kurdistan Region of Iraq.",
       "source": "Encyclopædia Britannica"
     },
     {
-      "id": "gen_1",
-      "category": "general",
+      "id": "kurd_1",
+      "category": "culture",
       "type": "mcq",
       "difficulty": "easy",
-      "question_ku": "لە زانستدا، ئاو لە چ دوو توخم پێکهاتووە؟ (H₂O)",
-      "question_en": "In science, which two elements make up water (H₂O)?",
-      "options_ku": ["هایدرۆجین و ئۆکسجین", "کاربۆن و ئاسن", "زێڕ و زیو", "سۆدیۆم و کلۆر"],
-      "options_en": ["Hydrogen and Oxygen", "Carbon and Iron", "Gold and Silver", "Sodium and Chlorine"],
+      "question_ku": "لە ئاڵای کوردستاندا، خۆری ناوەڕاست چەند تیشکی هەیە؟",
+      "question_en": "How many rays does the central sun on the Kurdistan flag have?",
+      "options_ku": ["٢١ تیشک", "١٢ تیشک", "٧ تیشک", "٢٤ تیشک"],
+      "options_en": ["21 rays", "12 rays", "7 rays", "24 rays"],
       "correct_index": 0,
-      "explanation_ku": "هەر گەردێکی ئاو لە دوو ئەتۆمی هایدرۆجین و یەک ئەتۆمی ئۆکسجین پێکهاتووە.",
-      "explanation_en": "Each water molecule contains two hydrogen atoms and one oxygen atom.",
-      "source": "General Chemistry"
+      "explanation_ku": "خۆری زێڕینی ناوەڕاستی ئاڵای کوردستان ٢١ تیشکی یەکسان و هاوسەنگی هەیە کە هێمای نەورۆز و نوێبوونەوەیە.",
+      "explanation_en": "The golden sun at the center of the Kurdish flag features 21 equal rays.",
+      "source": "Kurdistan Region Official Symbols"
     },
     {
-      "id": "gen_2",
-      "category": "general",
+      "id": "kurd_2",
+      "category": "history",
       "type": "mcq",
       "difficulty": "medium",
-      "question_ku": "لە بیرکاریدا، کۆی ناوەوەی گۆشەکانی سێگۆشە چەند پلەیە؟",
-      "question_en": "In mathematics, what is the sum of interior angles of a triangle?",
-      "options_ku": ["١٨٠ پلە", "٩٠ پلە", "٣٦٠ پلە", "٢٧٠ پلە"],
-      "options_en": ["180 degrees", "90 degrees", "360 degrees", "270 degrees"],
+      "question_ku": "ڕۆژی ڕۆژنامەگەریی کوردی دەکەوێتە چ بەروارێکەوە؟",
+      "question_en": "On which date is Kurdish Journalism Day observed?",
+      "options_ku": ["٢٢ی نیسان", "٢١ی ئازار", "١٦ی ئازار", "١ی ئایار"],
+      "options_en": ["April 22", "March 21", "March 16", "May 1"],
       "correct_index": 0,
-      "explanation_ku": "لە ئەندازەی ئیقلیدیسدا، کۆی هەر سێ گۆشەی ناوەوەی سێگۆشە هەمیشە ١٨٠ پلەیە.",
-      "explanation_en": "In Euclidean geometry, interior angles of a triangle always sum to 180°.",
-      "source": "Euclidean Geometry"
+      "explanation_ku": "لە یادی دەرچوونی یەکەم ژمارەی ڕۆژنامەی «کوردستان» لە ٢٢ی نیسانی ١٨٩٨دا یاد دەکرێتەوە.",
+      "explanation_en": "It marks the anniversary of the first issue of Kurdistan newspaper on April 22, 1898.",
+      "source": "Kurdish Journalism Archives"
     },
     {
-      "id": "gen_3",
-      "category": "general",
+      "id": "kurd_3",
+      "category": "culture",
       "type": "mcq",
       "difficulty": "medium",
-      "question_ku": "لە تەکنەلۆژیادا، کورتکراوەی «CPU» مانا چییە؟",
-      "question_en": "In technology, what does CPU stand for?",
-      "options_ku": ["یەکەی ناوەندی پرۆسێسکردن", "پەردەی کۆمپیوتەر", "هێڵی ئینتەرنێت", "پاتری مۆبایل"],
-      "options_en": ["Central Processing Unit", "Computer Screen", "Internet Line", "Mobile Battery"],
+      "question_ku": "هونەری «حەیران» زیاتر بە کام ناوچەی کوردستانەوە دەناسرێت؟",
+      "question_en": "Which Kurdish vocal tradition is especially associated with the plains and highlands around Erbil?",
+      "options_ku": ["حەیران", "فلامینکۆ", "بلووز", "سامبا"],
+      "options_en": ["Hayran", "Flamenco", "Blues", "Samba"],
       "correct_index": 0,
-      "explanation_ku": "CPU (Central Processing Unit) وەک مێشکی کۆمپیوتەر فەرمانەکان جێبەجێ دەکات.",
-      "explanation_en": "The CPU executes instructions and acts as the computer's main processor.",
-      "source": "Computer Science Fundamentals"
+      "explanation_ku": "حەیران یەکێکە لە ژانرە هەرە ڕەسەنەکانی گۆرانی و چیرۆکی زارەکی کوردی.",
+      "explanation_en": "Hayran is a traditional Kurdish vocal narrative genre.",
+      "source": "Kurdish Folklore Studies"
     },
     {
-      "id": "gen_4",
-      "category": "general",
+      "id": "kurd_4",
+      "category": "proverbs",
       "type": "mcq",
-      "difficulty": "hard",
-      "question_ku": "کام کیشوەر لە جیهاندا گەورەترین ڕووبەری زەوی هەیە؟",
-      "question_en": "Which continent has the largest land area on Earth?",
-      "options_ku": ["ئاسیا", "ئەفریقا", "ئەوروپا", "ئەمریکای باشوور"],
-      "options_en": ["Asia", "Africa", "Europe", "South America"],
+      "difficulty": "easy",
+      "question_ku": "کامیان لەم هەڵبژاردنانە پەندێکی کوردییە؟",
+      "question_en": "Which option is a Kurdish proverb?",
+      "options_ku": ["بەرد لە جێی خۆی سەنگینە", "خۆر لە ڕۆژئاوا هەڵدێت", "ئاو بە بێژنگ ناگیرێت", "کاتی خەو لە نیوەڕۆدایە"],
+      "options_en": ["A stone is weighty in its own place", "The sun rises in the west", "Water cannot be held in a sieve", "Sleep time is at noon"],
       "correct_index": 0,
-      "explanation_ku": "ئاسیا بە نزیکەی ٤٤.٥ ملیۆن کیلۆمەتری چوارگۆشە گەورەترین کیشوەری جیهانە.",
-      "explanation_en": "Asia is the largest continent at roughly 44.5 million km².",
-      "source": "National Geographic / Britannica"
+      "explanation_ku": "«بەرد لە جێی خۆی سەنگینە» پەندێکی کوردییە کە باسی گرنگیی بوونی شت و کەس لە شوێنی شیاوی خۆیدا دەکات.",
+      "explanation_en": "It emphasizes the value of everything being in its proper place.",
+      "source": "Kurdish Proverbs Collection"
     },
     {
-      "id": "gen_5",
-      "category": "general",
+      "id": "kurd_5",
+      "category": "explore",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question_ku": "ئەشکەوتی شانەدەر لە چ ڕوویەکەوە لە کەلەپووری ناوچەکەدا گرنگە؟",
+      "question_en": "Why is Shanidar Cave significant in regional heritage?",
+      "options_ku": ["شوێنەواری دێرینی مرۆڤایەتی و ژیانی پێشینانە", "بەنداوێکی کارۆئاوییە", "قەڵایەکی سەدەی بیستەمە", "دوورگەیەکە لە دەریاچەی وان"],
+      "options_en": ["An ancient prehistoric site", "A hydroelectric dam", "A 20th-century fortress", "An island in Lake Van"],
+      "correct_index": 0,
+      "explanation_ku": "ئەشکەوتی شانەدەر لە باکووری هەرێمی کوردستان یەکێکە لە گرنگترین شوێنەوارە دێرینەکانی مرۆڤایەتی.",
+      "explanation_en": "Shanidar Cave in northern Kurdistan Region is a major prehistoric archaeological site.",
+      "source": "Encyclopædia Britannica"
+    },
+    {
+      "id": "kurd_6",
+      "category": "culture",
       "type": "true_false",
       "difficulty": "easy",
-      "question_ku": "زەوی بە دەوری خۆردا دەسووڕێتەوە.",
-      "question_en": "The Earth orbits around the Sun.",
+      "question_ku": "جەمەدانی و کڵاو بەشێکن لە فۆلکلۆر و جلوبەرگی کوردەواری.",
+      "question_en": "Jamadani and traditional caps are part of Kurdish folklore and attire.",
       "options_ku": ["ڕاستە", "هەڵەیە"],
       "options_en": ["True", "False"],
       "correct_index": 0,
-      "explanation_ku": "زەوی لە ماوەی نزیکەی ٣٦٥.٢٥ ڕۆژدا یەک خولی تەواو بە دەوری خۆردا تەواو دەکات.",
-      "explanation_en": "Earth completes one orbit around the Sun approximately every 365.25 days.",
-      "source": "NASA"
+      "explanation_ku": "بەڵێ، جەمەدانی بەتایبەت لە ناوچەکانی هەولێر و دەوروبەریدا بەشێکی ناسراوی جلوبەرگی ڕەسەنە.",
+      "explanation_en": "Yes, the jamadani headscarf is a well-known part of traditional Kurdish attire.",
+      "source": "Kurdish Cultural Heritage"
+    },
+    {
+      "id": "kurd_7",
+      "category": "history",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question_ku": "کام شاعیری کلاسیکی کورد خاوەنی دیوانی «وەفایی»یە؟",
+      "question_en": "Which classical Kurdish poet is known for the Diwan of Wafaei?",
+      "options_ku": ["حاجی قادری کۆیی", "وەفایی", "مەولەوی", "نالی"],
+      "options_en": ["Haji Qadir Koyi", "Wafaei", "Mawlawi", "Nali"],
+      "correct_index": 1,
+      "explanation_ku": "وەفایی شاعیری دیاری سەدەی نۆزدەیەمی کوردە و دیوانەکەی یەکێکە لە سەرچاوە گرنگەکانی شیعری کوردی.",
+      "explanation_en": "Wafaei is a prominent 19th-century Kurdish poet whose diwan is a classic literary work.",
+      "source": "Encyclopædia Iranica"
+    },
+    {
+      "id": "kurd_8",
+      "category": "explore",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question_ku": "کام ناوچەی کوردی لە ساڵی ٢٠٢١دا وەک کەلەپووری تێکەڵی سروشتی و فەرهەنگی لە یوونێسکۆ تۆمار کرا؟",
+      "question_en": "Which Kurdish cultural landscape was inscribed by UNESCO in 2021?",
+      "options_ku": ["دۆڵی دێرێ", "هەورامان / ئۆرامان", "دەشتی هەولێر", "گەرمیان"],
+      "options_en": ["Dere Valley", "Hawraman / Uraman", "Erbil Plain", "Garmian"],
+      "correct_index": 1,
+      "explanation_ku": "هەورامان / ئۆرامان لە تەممووزی ٢٠٢١دا چووە لیستی کەلەپووری جیهانی یوونێسکۆ.",
+      "explanation_en": "Hawraman/Uraman was inscribed on the UNESCO World Heritage List in July 2021.",
+      "source": "UNESCO World Heritage Centre"
+    },
+    {
+      "id": "kurd_9",
+      "category": "culture",
+      "type": "mcq",
+      "difficulty": "medium",
+      "question_ku": "کام لەم دەربڕینانە بەشێکە لە کولتوری میوانداری و فەرهەنگی کوردەواری؟",
+      "question_en": "Which expression reflects traditional Kurdish hospitality?",
+      "options_ku": ["سەرچاو و سەرسەر", "بێدەنگ بە", "دەرگا دابخە", "دوور کەوە"],
+      "options_en": ["Welcome / On my eyes", "Be quiet", "Close the door", "Stay away"],
+      "correct_index": 0,
+      "explanation_ku": "«سەرچاو» و «سەرسەر» لە دەربڕینە باو و جوانەکانی ڕێز و میوانداری کوردین.",
+      "explanation_en": "Sarchaw and Sarsar are classic Kurdish expressions of respect and hospitality.",
+      "source": "Kurdish Cultural Expressions"
+    },
+    {
+      "id": "kurd_10",
+      "category": "history",
+      "type": "mcq",
+      "difficulty": "hard",
+      "question_ku": "لە ساڵی ٢٠١٩دا یوونێسکۆ شاری سلێمانی وەک چی ناساند؟",
+      "question_en": "In 2019, UNESCO designated Sulaymaniyah as a Creative City of what?",
+      "options_ku": ["شاری داهێنەری ئەدەبی", "شاری پیشەسازیی ئۆتۆمبێل", "پایتەختی بەندەری دەریایی", "ناوەندی فڕۆکەوانی"],
+      "options_en": ["Creative City of Literature", "Auto Industry City", "Maritime Port Capital", "Aviation Hub"],
+      "correct_index": 0,
+      "explanation_ku": "سلێمانی بەهۆی مێژووی ئەدەب، شاعیران و کتێبخانەکانیەوە لە ساڵی ٢٠١٩دا وەک شاری داهێنەری ئەدەبی تۆمار کرا.",
+      "explanation_en": "Sulaymaniyah was designated a UNESCO Creative City of Literature in 2019.",
+      "source": "UNESCO Creative Cities Network"
     }
   ],
   "history_ordering": [
     {
       "id": "ord_1",
       "difficulty": "medium",
-      "title_ku": "ئەم ڕووداوە مێژووییانە لە کۆنەوە بۆ نوێ ڕێکبخە:",
+      "title_ku": "ئەم ڕووداوە مێژوویی و فەرهەنگییانە لە کۆنەوە بۆ نوێ ڕێکبخە:",
       "title_en": "Arrange these historical events from oldest to newest:",
       "events": [
         {"year": 1784, "label_ku": "دامەزراندنی شاری سلێمانی لەلایەن میرنشینی بابان", "label_en": "Founding of Sulaymaniyah (Baban Emirate)"},
@@ -693,7 +799,20 @@
         {"year": 2014, "label_ku": "تۆمارکردنی قەڵای هەولێر لە لیستی یوونێسکۆ", "label_en": "UNESCO inscription of Erbil Citadel"}
       ],
       "source": "Encyclopædia Britannica / Encyclopædia Iranica / UNESCO"
+    },
+    {
+      "id": "ord_2",
+      "difficulty": "hard",
+      "title_ku": "ئەم وێستگە کەلەپوورییانەی کوردستان لە کۆنەوە بۆ نوێ ڕێکبخە:",
+      "title_en": "Order these Kurdish cultural and heritage milestones from earliest to latest:",
+      "events": [
+        {"year": 1784, "label_ku": "دامەزراندنی شاری سلێمانی", "label_en": "Founding of Sulaymaniyah"},
+        {"year": 1898, "label_ku": "دەرچوونی ڕۆژنامەی کوردستان", "label_en": "Publication of Kurdistan newspaper"},
+        {"year": 2014, "label_ku": "تۆمارکردنی قەڵای هەولێر لە یوونێسکۆ", "label_en": "UNESCO inscription of Erbil Citadel"},
+        {"year": 2021, "label_ku": "تۆمارکردنی هەورامان لە یوونێسکۆ", "label_en": "UNESCO inscription of Hawraman"}
+      ],
+      "source": "UNESCO / Encyclopædia Iranica"
     }
   ]
 }
-
+ 

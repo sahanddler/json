@@ -4,71 +4,239 @@
     "category": "proverbs",
     "type": "mcq",
     "difficulty": "easy",
-    "question_ku": "تەواوکردنی پەندی پێشینان: «دار بە بەری خۆی ____.»",
-    "question_en": "Complete the Kurdish proverb meaning 'one is weighted by their own deeds/kin':",
+    "question_ku": "مانای پەندی «بە قسەی خۆش مار لە کون دێتە دەر» چییە؟",
+    "question_en": "What does the proverb mean?",
     "options_ku": [
-      "دادەچەمێتەوە",
-      "دەسووتێت",
-      "دەشکێت",
-      "دەفڕێت"
+      "زمانی شیرین دەتوانێ کۆسپەکان لاببات",
+      "هەموو مارێک مەترسیدارە",
+      "قسەکردن هیچ سوودێکی نییە",
+      "هەمیشە بێدەنگ بە"
     ],
     "options_en": [
-      "bends down (with its own fruit)",
-      "burns",
-      "breaks",
-      "flies"
+      "Kind words can overcome obstacles",
+      "Every snake is dangerous",
+      "Talking is useless",
+      "Always remain silent"
     ],
     "correct_index": 0,
-    "explanation_ku": "«دار بە بەری خۆی دادەچەمێتەوە» بە واتای ئەوەی مرۆڤی خاوەن هێز و زانست دەبێت هێمن و سادە بێت.",
-    "explanation_en": "Like a fruit-laden tree bending down, knowledgeable people remain humble.",
-    "source": "Kurdish Proverbs Collection"
+    "explanation_ku": "قسەی جوان و مامەڵەی نەرم دەتوانێ دڵی خەڵک بەدەست بهێنێت و کێشەکان چارەسەر بکات.",
+    "explanation_en": "Kind words and gentle behavior can overcome difficulties.",
+    "source": "مێژووی ئەدەبی کوردی - عەلائەدین سەجادی"
   },
   {
     "id": "prov_2",
     "category": "proverbs",
     "type": "mcq",
-    "difficulty": "medium",
-    "question_ku": "مانای پەندی «قەترە قەترە دەبێتە گۆم» چییە؟",
-    "question_en": "What does the proverb 'Drop by drop becomes a lake' mean?",
+    "difficulty": "easy",
+    "question_ku": "تەواوکردنی پەندی پێشینان: «چی بچێنی ____».",
+    "question_en": "Complete the Kurdish proverb.",
     "options_ku": [
-      "هەوڵی بچووک و بەردەوام ئەنجامی گەورە دەدات",
-      "باران هەمیشە زەرەر دەدات",
-      "ئاو هیچ نرخێکی نییە",
-      "چاوەڕێ مەکە کار بکەیت"
+      "ئەوە ئەدرویتەوە",
+      "ئەوە لەبیر دەکەیت",
+      "ئەوە ون دەکەیت",
+      "ئەوە دەگۆڕیت"
     ],
     "options_en": [
-      "Small consistent efforts lead to big results",
-      "Rain is harmful",
-      "Water has no value",
-      "Avoid working"
+      "You reap what you sow",
+      "You forget it",
+      "You lose it",
+      "You change it"
     ],
     "correct_index": 0,
-    "explanation_ku": "بە واتای بەردەوامی و صەبرە؛ وەک خوێندنەوەی کەمێک هەموو ڕۆژێک!",
-    "explanation_en": "Consistent small steps compound into major achievements.",
-    "source": "Kurdish Proverbs Collection"
+    "explanation_ku": "ئەنجامی هەر کردارێک دەگەڕێتەوە بۆ خۆی؛ چاکە بکەیت چاکە دەبینیت و خراپە بکەیت ئەنجامی خراپ دەبینیت.",
+    "explanation_en": "Your actions determine the results you receive.",
+    "source": "مێژووی ئەدەبی کوردی - عەلائەدین سەجادی"
   },
   {
     "id": "prov_3",
     "category": "proverbs",
     "type": "mcq",
-    "difficulty": "hard",
-    "question_ku": "تەواوکردنی پەندی: «گەر دەتەوێت بزانیت پێگەی مرۆڤ چییە، سەیری ____ بکە.»",
-    "question_en": "Complete the saying: 'To know a person's character, look at their ____.'",
+    "difficulty": "medium",
+    "question_ku": "مانای پەندی «چەپڵە بە دەستێک لێ نادری» چییە؟",
+    "question_en": "What does this proverb mean?",
     "options_ku": [
-      "هاوڕێکانی",
-      "دیوارەکەی",
-      "ڕەنگی چاوی",
-      "کڵاوەکەی"
+      "بەبێ هاوکاری دوو لایەن کارێک سەرناکەوێت",
+      "هەموو کەسێک دەبێت تەنیایی بژیت",
+      "دەست هەمیشە پێویستی بە کارکردنە",
+      "هاوکاری هیچ کاریگەرییەکی نییە"
     ],
     "options_en": [
-      "friends/companions",
-      "wall",
-      "eye color",
-      "hat"
+      "Cooperation requires more than one side",
+      "Everyone should live alone",
+      "Hands always need work",
+      "Cooperation has no effect"
     ],
     "correct_index": 0,
-    "explanation_ku": "هاوڕێ و ژینگەی مرۆڤ ڕەنگدانەوەی بیروباوەڕ و هەڵسوکەوتی ئەوە.",
-    "explanation_en": "A person's companions reflect their values and habits.",
-    "source": "Kurdish Proverbs Collection"
+    "explanation_ku": "وەک چەپڵەلێدان کە پێویستی بە دوو دەستە، زۆر کار بە هاوکاری هەردوو لایەن ئەنجام دەدرێت.",
+    "explanation_en": "Many things require cooperation between two sides.",
+    "source": "مێژووی ئەدەبی کوردی - عەلائەدین سەجادی"
+  },
+  {
+    "id": "prov_4",
+    "category": "proverbs",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_ku": "پەندی «ئاسنی سارد بە فوو گەرم نابێ» ئاماژە بە چی دەکات؟",
+    "question_en": "What does this proverb teach?",
+    "options_ku": [
+      "هەر کارێک پێویستی بە ئامادەکاری و ئامرازە",
+      "هەموو کارێک بە قسە ئەنجام دەدرێت",
+      "ئاسن هەمیشە ساردە",
+      "کارکردن پێویستی بە بیرکردنەوە نییە"
+    ],
+    "options_en": [
+      "Every task requires preparation and tools",
+      "Everything can be done by talking",
+      "Iron is always cold",
+      "Work requires no thought"
+    ],
+    "correct_index": 0,
+    "explanation_ku": "بۆ سەرکەوتن لە هەر کارێکدا دەبێت ئامادەکاری و هۆکاری پێویستت هەبێت.",
+    "explanation_en": "Success requires preparation and the right resources.",
+    "source": "مێژووی ئەدەبی کوردی - عەلائەدین سەجادی"
+  },
+  {
+    "id": "prov_5",
+    "category": "proverbs",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_ku": "مانای پەندی «گیا لەسەر بنجی خۆی ئەڕوێتەوە» چییە؟",
+    "question_en": "What does this proverb mean?",
+    "options_ku": [
+      "هەموو شتێک دەگەڕێتەوە بۆ ڕەچەڵەک و بنەچەی خۆی",
+      "گیا لە هەموو شوێنێک دەڕوێت",
+      "هەموو شتێک بە ئاو دەژی",
+      "بنەچە هیچ گرنگییەکی نییە"
+    ],
+    "options_en": [
+      "Everything reflects its origins",
+      "Grass grows everywhere",
+      "Everything lives on water",
+      "Origins do not matter"
+    ],
+    "correct_index": 0,
+    "explanation_ku": "مرۆڤ و شتەکان زۆرجار تایبەتمەندییەکانی بنەچە و ڕەچەڵەکی خۆیان دەردەخەن.",
+    "explanation_en": "Things often reflect their origins and roots.",
+    "source": "مێژووی ئەدەبی کوردی - عەلائەدین سەجادی"
+  },
+  {
+    "id": "prov_6",
+    "category": "proverbs",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_ku": "مانای پەندی «قەدری مانگ نییە تا نەگاتە شەو» چییە؟",
+    "question_en": "What does this proverb mean?",
+    "options_ku": [
+      "نرخی کەسایەتی زانا لە شوێنی گونجاودا دەردەکەوێت",
+      "مانگ تەنها لە شەودا دەردەکەوێت",
+      "هەموو کەسێک دەبێت شەو کار بکات",
+      "ڕۆژ لە شەو باشترە"
+    ],
+    "options_en": [
+      "A knowledgeable person is valued in the right setting",
+      "The moon appears only at night",
+      "Everyone must work at night",
+      "Day is better than night"
+    ],
+    "correct_index": 0,
+    "explanation_ku": "وەک مانگ کە لە شەودا ڕووناکییەکەی دەردەکەوێت، بەهای زانا لە کات و شوێنی گونجاودا دەناسرێت.",
+    "explanation_en": "A person's true value becomes clear in the right environment.",
+    "source": "مێژووی ئەدەبی کوردی - عەلائەدین سەجادی"
+  },
+  {
+    "id": "prov_7",
+    "category": "proverbs",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_ku": "تەواوکردنی پەندی: «بەرخ هەر لەناو کۆزدا ____».",
+    "question_en": "Complete the Kurdish proverb.",
+    "options_ku": [
+      "نامێنێ",
+      "دەخەوێت",
+      "دەمرێت",
+      "دەگەڕێتەوە"
+    ],
+    "options_en": [
+      "Does not remain there",
+      "Sleeps",
+      "Dies",
+      "Returns"
+    ],
+    "correct_index": 0,
+    "explanation_ku": "ئاماژەیە بەوەی کە گۆڕان لە ژیاندا شتێکی سروشتییە و هیچ بارودۆخێک هەمیشەیی نییە.",
+    "explanation_en": "Change is natural, and no situation lasts forever.",
+    "source": "مێژووی ئەدەبی کوردی - عەلائەدین سەجادی"
+  },
+  {
+    "id": "prov_8",
+    "category": "proverbs",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_ku": "مانای پەندی «سوار هەتا نەگلێ نابێ بە سوار» چییە؟",
+    "question_en": "What does this proverb mean?",
+    "options_ku": [
+      "بۆ گەیشتن بە ئامانج دەبێت ڕووبەڕووی تەنگوچەڵەمە ببیتەوە",
+      "سواربوون کاری ئاسان نییە",
+      "هەموو کەسێک دەبێت ئەسپێکی هەبێت",
+      "سەرکەوتن بەبێ هەوڵ دەست دەکەوێت"
+    ],
+    "options_en": [
+      "Challenges are part of achieving goals",
+      "Riding is difficult",
+      "Everyone needs a horse",
+      "Success comes without effort"
+    ],
+    "correct_index": 0,
+    "explanation_ku": "مرۆڤ بۆ گەیشتن بە ئامانج دەبێت هەندێک قورسایی و تەنگوچەڵەمە قبوڵ بکات.",
+    "explanation_en": "Achieving goals often involves facing difficulties.",
+    "source": "مێژووی ئەدەبی کوردی - عەلائەدین سەجادی"
+  },
+  {
+    "id": "prov_9",
+    "category": "proverbs",
+    "type": "mcq",
+    "difficulty": "easy",
+    "question_ku": "تەواوکردنی پەندی: «زۆرەملێ مل شکانی ____».",
+    "question_en": "Complete the Kurdish proverb.",
+    "options_ku": [
+      "لەدوایە",
+      "لە پێشەوەیە",
+      "لە ناوەڕاستدایە",
+      "هەرگیز نییە"
+    ],
+    "options_en": [
+      "Comes afterward",
+      "Comes first",
+      "Is in the middle",
+      "Never happens"
+    ],
+    "correct_index": 0,
+    "explanation_ku": "کارکردن بە زۆر و بێ ئارامی زۆرجار دەبێتە هۆی شکستی کار؛ هێمنی و دانایی باشترە.",
+    "explanation_en": "Forcing things often leads to failure; patience is better.",
+    "source": "مێژووی ئەدەبی کوردی - عەلائەدین سەجادی"
+  },
+  {
+    "id": "prov_10",
+    "category": "proverbs",
+    "type": "mcq",
+    "difficulty": "medium",
+    "question_ku": "مانای پەندی «ڕۆژان ڕۆژی لە دوایە» چییە؟",
+    "question_en": "What does this proverb mean?",
+    "options_ku": [
+      "بارودۆخی ژیان دەگۆڕێت و نابێت پشت بە ئێستا ببەسترێت",
+      "هەموو ڕۆژێک وەک یەکە",
+      "ڕۆژەکان هەرگیز کۆتایی نایەن",
+      "هەمیشە دەبێت چاوەڕێی ڕۆژ بیت"
+    ],
+    "options_en": [
+      "Life changes, so do not rely only on the present",
+      "Every day is the same",
+      "Days never end",
+      "Always wait for daylight"
+    ],
+    "correct_index": 0,
+    "explanation_ku": "مرۆڤ نابێت لە ئێستادا زۆر خەرجی بکات و سبەی لەبیر بکات، چونکە ڕۆژانی داهاتوو جیاوازن.",
+    "explanation_en": "Life changes, so it is wise to prepare for the future.",
+    "source": "مێژووی ئەدەبی کوردی - عەلائەدین سەجادی"
   }
 ]

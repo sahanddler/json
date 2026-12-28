@@ -562,6 +562,42 @@
   "views": 19000,
   "imageUrl": "https://github.com/sahanddler/pdf/raw/main/hormzyar.png"
 },
+  {
+  "id": "kanal21",
+  "name": "Kanal 21",
+  "streamUrl": "https://183.giatvcdn.com/giatv/giatv-kanali21/kanali21/playlist.m3u8",
+  "descriptionKu": "کەناڵ 21",
+  "descriptionAr": "قناة 21",
+  "descriptionEn": "Kanal 21",
+  "category": "all",
+  "language": "sorani",
+  "views": 19000,
+  "imageUrl": "https://github.com/sahanddler/pdf/raw/main/kanal21.png"
+},
+    {
+  "id": "halwesttv",
+  "name": "Halwest tv",
+  "streamUrl": "https://halwest-live.ai.studio/api/iptv/live.m3u8",
+  "descriptionKu": "کەناڵ هەڵوێست",
+  "descriptionAr": "قناة هلویست",
+  "descriptionEn": "Halwest tv",
+  "category": "all",
+  "language": "sorani",
+  "views": 19000,
+  "imageUrl": "https://github.com/sahanddler/pdf/raw/main/hawlest.png"
+},
+    {
+  "id": "raftv",
+  "name": "Raf tv",
+  "streamUrl": "https://183.giatvcdn.com/ssh101/ssh101/raftv/playlist.m3u8",
+  "descriptionKu": "کەناڵ ڕاف",
+  "descriptionAr": "قناة راف",
+  "descriptionEn": "Raf tv",
+  "category": "all",
+  "language": "sorani",
+  "views": 19000,
+  "imageUrl": "https://github.com/sahanddler/pdf/raw/main/raf.png"
+},
     {
   "id": "infinity",
   "name": "Infinity tv",

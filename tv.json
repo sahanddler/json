@@ -246,19 +246,7 @@
   "views": 50000,
   "imageUrl": "https://github.com/sahanddler/pdf/raw/main/nrtsport.png"
 },   
-         
-{
-  "id": "Ava Sport",
-  "name": "Ava Sport",
-  "streamUrl": "http://185.95.184.33:25461/live/120541/20364/4690.m3u8",
-  "descriptionKu": "ئاڤا سپۆڕت",
-  "descriptionAr": "آفا سبورت",
-  "descriptionEn": "Ava Sport",
-  "category": "sport",
-  "language": "sorani",
-  "views": 50000,
-  "imageUrl": "https://github.com/sahanddler/pdf/raw/main/avas.png"
-},
+
      {
   "id": "BINER TV",
   "name": "BINER TV",
@@ -272,18 +260,6 @@
   "imageUrl": "https://github.com/sahanddler/pdf/raw/main/buner.png"
 },
 
-    {
-  "id": "Qallam sport",
-  "name": "Qallam Sport",
-  "streamUrl": "http://185.95.184.33:25461/live/120541/20364/4364.m3u8",
-  "descriptionKu": "قەڵەم سپۆڕت",
-  "descriptionAr": "قلم سبورت",
-  "descriptionEn": "Qallam Sport",
-  "category": "sport",
-  "language": "sorani",
-  "views": 50000,
-  "imageUrl": "https://github.com/sahanddler/pdf/raw/main/qallam.png"
-},
     
    
 {
@@ -298,20 +274,7 @@
   "views": 50000,
   "imageUrl": "https://github.com/sahanddler/pdf/raw/main/gewher.png"
 },
-{
-  "id": "iraqia_sport",
-  "name": "Al Iraqia Sport",
-  "streamUrl": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
-  "descriptionKu": "وەرزشی ئەل عێراقیە",
-  "descriptionAr": "العراقية الرياضية",
-  "descriptionEn": "Al Iraqia Sport",
-  "category": "sport",
-  "language": "arabic",
-  "views": 27000,
-  "imageUrl": "https://github.com/sahanddler/pdf/raw/main/aliraqis.png"
-}, 
-        
-    
+
 
 {
   "id": "khak",

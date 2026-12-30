@@ -123,6 +123,18 @@
   "views": 18000,
   "imageUrl": "https://github.com/sahanddler/pdf/raw/main/kirkuk.png"
 },
+  {
+  "id": "utv",
+  "name": "UTV Hawler",
+  "streamUrl": "https://183.giatvcdn.com/giatv/giatv-oneplus_UTV/oneplus_UTV/chunks.m3u8",
+  "descriptionKu": "کەناڵی یەکگرتوو هەولێر",
+  "descriptionAr": "قناة UTV HAWLER",
+  "descriptionEn": "UTV HAWELER",
+  "category": "news",
+  "language": "sorani",
+  "views": 18000,
+  "imageUrl": "https://github.com/sahanddler/pdf/raw/main/UTVH.png"
+},
     {
   "id": "speda",
   "name": "Speda TV",

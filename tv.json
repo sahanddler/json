@@ -237,7 +237,7 @@
     {
   "id": "NRT Sport",
   "name": "NRT SPORT",
-  "streamUrl": "https://kurdtv.org/api/public/hls?u=https%3A%2F%2Fprod-fastly-us-west-2.video.pscp.tv%2FTranscoding%2Fv1%2Fhls%2FkA3e91YvQqDuRhKY7wFL_POIs1JFWAmAq78A2B8s2M-6m9AybVnm8u0BOnRGvAR4Gz-7sPXzSV0_nLBU335odA%2Ftranscode%2Fus-west-2%2Fperiscope-replay-direct-prod-us-west-2-public%2FeyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsInZlcnNpb24iOiIyIn0.eyJFbmNvZGVyU2V0dGluZyI6ImVuY29kZXJfc2V0dGluZ18xMDgwcDMwXzEwIiwiSGVpZ2h0IjoxMDgwLCJLYnBzIjo1NTAwLCJXaWR0aCI6MTkyMH0.OImMZabKYJ0cs9CnIapU-4aBk6KNBiJxi1hh-6l4BZ4%2Fdynamic_delta.m3u8%3Ftype%3Dlive&_HLS_skip=YES",
+  "streamUrl": "http://ztv01.info:8080/play/live.php?mac=00:1A:79:6E:2A:20&stream=802189&extension=m3u8",
   "descriptionKu": "ئێن ئاڕتی سپۆڕت",
   "descriptionAr": "إن آر تي سبورت",
   "descriptionEn": "NRT Sport",

@@ -1,33 +1,5 @@
 {
   "products": {
-    "prod_2": {
-      "name": "Ivory SilkEvening Blazer",
-      "name_ku": "چاکەتی ئاوریشمی سپی",
-      "description": "Minimalist ivory blazer crafted for effortless evening elegance.",
-      "description_ku": "چاکەتی کلاسیکی سپی بە دیزاینی مۆدێرن بۆ بۆنە تایبەتەکان.",
-      "price": 120,
-      "discount_price": 96,
-      "category_id": "women",
-      "images": [
-        "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=800"
-      ],
-      "sizes": [
-        "S",
-        "M",
-        "L"
-      ],
-      "colors": [
-        "White",
-        "Silver"
-      ],
-      "stock_quantity": 8,
-      "is_available": true,
-      "is_featured": true,
-      "is_new_arrival": true,
-      "is_popular": true,
-      "is_special_offer": true,
-      "created_at": 1735390000000
-    },
     "prod_3": {
       "name": "Obsidian Leather Sneakers",
       "name_ku": "پێڵاوی چەرمی ڕەش",

@@ -1,5 +1,34 @@
 {
   "products": {
+    "-PAH3NyrH-Y_MiW6JolJ": {
+      "name": "Saha d",
+      "name_ku": "ژدژر",
+      "description": "Rjrj",
+      "description_ku": "ژرژر",
+      "price": 250,
+      "discount_price": 20,
+      "category_id": "bags",
+      "images": [
+        "https://zbxkuvprurslfpmxyogk.supabase.co/storage/v1/object/public/krd-fashion/products/temp_1798820691805/1798820691805.jpg"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "stock_quantity": 10,
+      "is_available": true,
+      "is_featured": false,
+      "is_new_arrival": false,
+      "is_popular": false,
+      "is_special_offer": false,
+      "created_at": 1798820695991
+    },
     "prod_3": {
       "name": "Obsidian Leather Sneakers",
       "name_ku": "پێڵاوی چەرمی ڕەش",
@@ -94,6 +123,15 @@
     }
   },
   "banners": {
+    "-PAH2a7ZORz6TJQfteJX": {
+      "title": "تفففف",
+      "title_ku": "فگت",
+      "subtitle": "گگگ",
+      "subtitle_ku": "ففت",
+      "image_url": "https://zbxkuvprurslfpmxyogk.supabase.co/storage/v1/object/public/krd-fashion/banners/temp_1798820480628/1798820480628.jpg",
+      "sort_order": 0,
+      "is_active": true
+    },
     "banner_1": {
       "title": "Monochrome Luxury Collection",
       "title_ku": "کۆلێکشنی شاهانەی ڕەش و سپی",

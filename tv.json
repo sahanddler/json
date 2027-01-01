@@ -376,6 +376,7 @@
   "views": 9000,
   "imageUrl": "https://github.com/sahanddler/pdf/raw/main/gkplus.png"
 },
+  
     {
   "id": "zagros24",
   "name": "Zagros 24",
@@ -388,7 +389,18 @@
   "views": 9000,
   "imageUrl": "https://github.com/sahanddler/pdf/raw/main/zagros24.png"
 },
-   
+       {
+  "id": "xabir",
+  "name": "Xabir TV",
+  "streamUrl": "https://183.giatvcdn.com/giatv/giatv-oneplus_XabirTV/oneplus_XabirTV/chunks.m3u8",
+  "descriptionKu": "کەناڵی خەبیر",
+  "descriptionAr": "قناة خبیر",
+  "descriptionEn": "Xabir TV",
+  "category": "all",
+  "language": "sorani",
+  "views": 9000,
+  "imageUrl": "https://github.com/sahanddler/pdf/raw/main/xabir.png"
+},
 
     {
   "id": "mirna",
@@ -906,7 +918,7 @@
 {
   "id": "onekids",
   "name": "One Kids",
-  "streamUrl": "https://lbgo.bozztv.com/ssh101/ssh101/onekids4k/chunks.m3u8",
+  "streamUrl": "https://183.giatvcdn.com/giatv/giatv-onekids/onekids/chunks.m3u8",
   "descriptionKu": "کەناڵی وەن مندالان",
   "descriptionAr": "ون للأطفال",
   "descriptionEn": "One Kids",

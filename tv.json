@@ -1,4 +1,16 @@
 [
+    {
+    "id": "rudaw",
+    "name": "rudaw",
+    "streamUrl": "http://148.135.207.7:2082/live/00000/00000/310.ts",
+    "descriptionKu": "هەواڵ و ڕووداوەکانی هەرێمی کوردستان",
+    "descriptionAr": "الأخبار والأحداث في إقليم كردستان",
+    "descriptionEn": "News and events in the Kurdistan Region",
+    "category": "news",
+    "language": "sorani",
+    "views": 50000,
+    "imageUrl": "https://github.com/sahanddler/pdf/raw/main/rudaw.png"
+  },
 
   {
     "id": "rudaw",

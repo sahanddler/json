@@ -1,4 +1,89 @@
 {
+  "products": {
+    "prod_2": {
+      "name": "Ivory SilkEvening Blazer",
+      "name_ku": "چاکەتی ئاوریشمی سپی",
+      "description": "Minimalist ivory blazer crafted for effortless evening elegance.",
+      "description_ku": "چاکەتی کلاسیکی سپی بە دیزاینی مۆدێرن بۆ بۆنە تایبەتەکان.",
+      "price": 120,
+      "discount_price": 96,
+      "category_id": "women",
+      "images": [
+        "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=800"
+      ],
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "colors": [
+        "White",
+        "Silver"
+      ],
+      "stock_quantity": 8,
+      "is_available": true,
+      "is_featured": true,
+      "is_new_arrival": true,
+      "is_popular": true,
+      "is_special_offer": true,
+      "created_at": 1735390000000
+    },
+    "prod_3": {
+      "name": "Obsidian Leather Sneakers",
+      "name_ku": "پێڵاوی چەرمی ڕەش",
+      "description": "Handcrafted matte black leather sneakers with cushioned sole.",
+      "description_ku": "پێڵاوی چەرمی ئەسڵی ڕەش بە دیزاینی سادە و ئارام.",
+      "price": 89,
+      "category_id": "shoes",
+      "images": [
+        "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800"
+      ],
+      "sizes": [
+        "40",
+        "41",
+        "42",
+        "43",
+        "44"
+      ],
+      "colors": [
+        "Black",
+        "White"
+      ],
+      "stock_quantity": 15,
+      "is_available": true,
+      "is_featured": false,
+      "is_new_arrival": true,
+      "is_popular": true,
+      "is_special_offer": false,
+      "created_at": 1735380000000
+    },
+    "prod_4": {
+      "name": "Silver Chronograph Watch",
+      "name_ku": "کاتژمێری زیوی کلاسیک",
+      "description": "Stainless steel silver watch with minimalist black dial.",
+      "description_ku": "کاتژمێری ستیلی زیوی بە مینای ڕەش و دژە ئاو.",
+      "price": 199,
+      "discount_price": 159,
+      "category_id": "watches",
+      "images": [
+        "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=800"
+      ],
+      "sizes": [
+        "Standard"
+      ],
+      "colors": [
+        "Silver",
+        "Black"
+      ],
+      "stock_quantity": 6,
+      "is_available": true,
+      "is_featured": true,
+      "is_new_arrival": false,
+      "is_popular": true,
+      "is_special_offer": true,
+      "created_at": 1735370000000
+    }
+  },
   "categories": {
     "men": {
       "name": "Men's Clothing",
@@ -34,13 +119,6 @@
       "image_url": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600",
       "sort_order": 5,
       "is_active": true
-    },
-    "accessories": {
-      "name": "Accessories",
-      "name_ku": "ئێکسسوارات",
-      "image_url": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600",
-      "sort_order": 6,
-      "is_active": true
     }
   },
   "banners": {
@@ -51,8 +129,8 @@
       "subtitle_ku": "داشکاندن تا ٣٠٪ بۆ وەرزی نوێ",
       "image_url": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1000",
       "target_category_id": "women",
-      "is_active": true,
-      "sort_order": 1
+      "sort_order": 1,
+      "is_active": true
     },
     "banner_2": {
       "title": "Minimalist Menswear",
@@ -61,114 +139,8 @@
       "subtitle_ku": "پاڵتۆ و چاکەتی تایبەت",
       "image_url": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=1000",
       "target_category_id": "men",
-      "is_active": true,
-      "sort_order": 2
-    }
-  },
-  "products": {
-    "prod_1": {
-      "name": "Charcoal Tailored Wool Coat",
-      "name_ku": "پاڵتۆی خوری ڕەساسی",
-      "description": "Premium double-breasted charcoal wool coat with structured shoulders and satin lining.",
-      "description_ku": "پاڵتۆی خوری نایاب بە ڕەنگی ڕەساسی تۆخ و کوالێتی بەرز.",
-      "price": 145.0,
-      "discount_price": 115.0,
-      "category_id": "men",
-      "images": [
-        "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=800",
-        "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800"
-      ],
-      "sizes": ["M", "L", "XL"],
-      "colors": ["Charcoal", "Black"],
-      "stock_quantity": 12,
-      "is_available": true,
-      "is_featured": true,
-      "is_new_arrival": true,
-      "is_popular": true,
-      "is_special_offer": true,
-      "created_at": 1735400000000
-    },
-    "prod_2": {
-      "name": "Ivory SilkEvening Blazer",
-      "name_ku": "چاکەتی ئاوریشمی سپی",
-      "description": "Minimalist ivory blazer crafted for effortless evening elegance.",
-      "description_ku": "چاکەتی کلاسیکی سپی بە دیزاینی مۆدێرن بۆ بۆنە تایبەتەکان.",
-      "price": 120.0,
-      "discount_price": 96.0,
-      "category_id": "women",
-      "images": [
-        "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=800"
-      ],
-      "sizes": ["S", "M", "L"],
-      "colors": ["White", "Silver"],
-      "stock_quantity": 8,
-      "is_available": true,
-      "is_featured": true,
-      "is_new_arrival": true,
-      "is_popular": true,
-      "is_special_offer": true,
-      "created_at": 1735390000000
-    },
-    "prod_3": {
-      "name": "Obsidian Leather Sneakers",
-      "name_ku": "پێڵاوی چەرمی ڕەش",
-      "description": "Handcrafted matte black leather sneakers with cushioned sole.",
-      "description_ku": "پێڵاوی چەرمی ئەسڵی ڕەش بە دیزاینی سادە و ئارام.",
-      "price": 89.0,
-      "category_id": "shoes",
-      "images": [
-        "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=800"
-      ],
-      "sizes": ["40", "41", "42", "43", "44"],
-      "colors": ["Black", "White"],
-      "stock_quantity": 15,
-      "is_available": true,
-      "is_featured": false,
-      "is_new_arrival": true,
-      "is_popular": true,
-      "is_special_offer": false,
-      "created_at": 1735380000000
-    },
-    "prod_4": {
-      "name": "Silver Chronograph Watch",
-      "name_ku": "کاتژمێری زیوی کلاسیک",
-      "description": "Stainless steel silver watch with minimalist black dial.",
-      "description_ku": "کاتژمێری ستیلی زیوی بە مینای ڕەش و دژە ئاو.",
-      "price": 199.0,
-      "discount_price": 159.0,
-      "category_id": "watches",
-      "images": [
-        "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=800"
-      ],
-      "sizes": ["Standard"],
-      "colors": ["Silver", "Black"],
-      "stock_quantity": 6,
-      "is_available": true,
-      "is_featured": true,
-      "is_new_arrival": false,
-      "is_popular": true,
-      "is_special_offer": true,
-      "created_at": 1735370000000
-    },
-    "prod_5": {
-      "name": "Structured Tote Bag",
-      "name_ku": "جانتای دەستی ڕەش",
-      "description": "Sleek structured tote bag in pebbled black vegan leather.",
-      "description_ku": "جانتای دەستی مۆدێرن بە ڕەنگی ڕەش و قەبارەی گونجاو.",
-      "price": 75.0,
-      "category_id": "bags",
-      "images": [
-        "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800"
-      ],
-      "sizes": ["Standard"],
-      "colors": ["Black", "Charcoal"],
-      "stock_quantity": 10,
-      "is_available": true,
-      "is_featured": true,
-      "is_new_arrival": true,
-      "is_popular": false,
-      "is_special_offer": false,
-      "created_at": 1735360000000
+      "sort_order": 2,
+      "is_active": true
     }
   }
 }
